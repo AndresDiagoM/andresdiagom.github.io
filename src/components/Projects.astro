@@ -4,6 +4,9 @@ import NextJS from "./icons/NextJS.astro"
 import Tailwind from "./icons/Tailwind.astro"
 import Link from "./icons/Link.astro"
 import LinkButton from "./LinkButton.astro"
+import NodeJS from "./icons/NodeJs.astro"
+import Express from "./icons/Express.astro"
+import React from "./icons/React.astro"
 
 const TAGS = {
   NEXT: {
@@ -16,25 +19,58 @@ const TAGS = {
     class: "bg-[#003159] text-white",
     icon: Tailwind,
   },
+  NODEJS: {
+    name: "Node.js",
+    class: "bg-[#68A063] text-white",
+    icon: NodeJS,
+  },
+  EXPRESS: {
+    name: "Express",
+    class: "bg-[#000000] text-white",
+    icon: Express,
+  },
+  REACT: {
+    name: "React",
+    class: "bg-white text-black",
+    icon: React,
+  },
 }
 const PROJECTS = [
+  // {
+  //   title: "SVGL - A beautiful library with SVG logos",
+  //   description:
+  //     "Biblioteca de logos SVG de las marcas más populares. +10k visitas al mes. +2K svgs descargados. Creado desde cero con Next.js, React y Tailwind CSS.",
+  //   link: "https://svgl.vercel.app/",
+  //   github: "https://github.com/pheralb/svgl",
+  //   image: "/projects/svgl.webp",
+  //   tags: [TAGS.NEXT, TAGS.TAILWIND],
+  // },
+  // {
+  //   title: "AdventJS - Retos de programación con JavaScript y TypeScript",
+  //   description:
+  //     "Plataforma gratuita con retos de programación. Más de 1 millón de visitas en un mes. +50K retos completados. Creada desde cero con Next.js, React y Tailwind CSS.",
+  //   link: "https://adventjs.dev",
+  //   image: "/projects/adventjs.webp",
+  //   tags: [TAGS.NEXT, TAGS.TAILWIND],
+  // }, 
   {
-    title: "SVGL - A beautiful library with SVG logos",
+    title: "Curso de React en Platzi",
     description:
-      "Biblioteca de logos SVG de las marcas más populares. +10k visitas al mes. +2K svgs descargados. Creado desde cero con Next.js, React y Tailwind CSS.",
-    link: "https://svgl.vercel.app/",
-    github: "https://github.com/pheralb/svgl",
-    image: "/projects/svgl.webp",
-    tags: [TAGS.NEXT, TAGS.TAILWIND],
+      "Curso de React en Platzi. Proyectos realizados en el curso de React.js. Creado desde cero con React.js, JavaScript y Tailwind CSS.",
+    link: "https://github.com/AndresDiagoM/curso-react-platzi",
+    github: "https://github.com/AndresDiagoM/curso-react-platzi",
+    image: "src/components/icons/image.png",
+    tags: [TAGS.REACT],
   },
   {
-    title: "AdventJS - Retos de programación con JavaScript y TypeScript",
+    title: "Curso de Node.js en Platzi",
     description:
-      "Plataforma gratuita con retos de programación. Más de 1 millón de visitas en un mes. +50K retos completados. Creada desde cero con Next.js, React y Tailwind CSS.",
-    link: "https://adventjs.dev",
-    image: "/projects/adventjs.webp",
-    tags: [TAGS.NEXT, TAGS.TAILWIND],
-  },
+      "Curso de Node.js en Platzi. Proyectos realizados en el curso de Node.js. Creado desde cero con Node.js, JavaScript y Express.",
+    link: "https://github.com/AndresDiagoM/curso-nodejs-microservicios",
+    github: "https://github.com/AndresDiagoM/curso-nodejs-microservicios",
+    image: "",
+    tags: [TAGS.NODEJS, TAGS.EXPRESS],
+  }
 ]
 ---
 
@@ -44,7 +80,7 @@ const PROJECTS = [
     <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
   <div class="w-full md:w-1/2">
     <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
-      <img alt="Recién llegado vs 5 años en Nueva Zelanda" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
+      <img alt="Porject img" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
     </div>
   </div>
 

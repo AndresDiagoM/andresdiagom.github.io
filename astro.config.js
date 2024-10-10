@@ -5,8 +5,8 @@ import robotsTxt from "astro-robots-txt";
 
 // https://astro.build/config
 export default defineConfig({
-	base: "andresdiagom.github.io",
+	base: "/",
 	integrations: [tailwind(), robotsTxt()],
 	site: "https://andresdiagom.github.io/",
-	outDir: "./docs",
+	// outDir: "./docs",
 });

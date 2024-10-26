@@ -1,18 +1,25 @@
 ---
+import Angular from "./icons/Angular.astro"
+import Express from "./icons/ExpressJS.astro"
 import GitHub from "./icons/GitHub.astro"
-import NextJS from "./icons/NextJS.astro"
-import Tailwind from "./icons/Tailwind.astro"
 import Link from "./icons/Link.astro"
-import LinkButton from "./LinkButton.astro"
-import NodeJS from "./icons/NodeJs.astro"
-import Express from "./icons/Express.astro"
+import NextJS from "./icons/NextJS.astro"
+import NodeJS from "./icons/NodeJS18.astro"
 import React from "./icons/React.astro"
+import Tailwind from "./icons/Tailwind.astro"
+import Vercel from "./icons/Vercel.astro"
+import LinkButton from "./LinkButton.astro"
 
 const TAGS = {
   NEXT: {
     name: "Next.js",
     class: "bg-black text-white",
     icon: NextJS,
+  },
+  VERCEL: {
+    name: "Vercel",
+    class: "bg-white text-black",
+    icon: Vercel,
   },
   TAILWIND: {
     name: "Tailwind CSS",
@@ -21,12 +28,12 @@ const TAGS = {
   },
   NODEJS: {
     name: "Node.js",
-    class: "bg-[#68A063] text-white",
+    class: "bg-white text-black",
     icon: NodeJS,
   },
   EXPRESS: {
     name: "Express",
-    class: "bg-[#000000] text-white",
+    class: "bg-[#FFFFFF] text-black",
     icon: Express,
   },
   REACT: {
@@ -34,51 +41,39 @@ const TAGS = {
     class: "bg-white text-black",
     icon: React,
   },
+  ANGULAR: {
+    name: "Angular",
+    class: "bg-[#bd624e] text-black",
+    icon: Angular,
+  },
 }
 const PROJECTS = [
-  // {
-  //   title: "SVGL - A beautiful library with SVG logos",
-  //   description:
-  //     "Biblioteca de logos SVG de las marcas más populares. +10k visitas al mes. +2K svgs descargados. Creado desde cero con Next.js, React y Tailwind CSS.",
-  //   link: "https://svgl.vercel.app/",
-  //   github: "https://github.com/pheralb/svgl",
-  //   image: "/projects/svgl.webp",
-  //   tags: [TAGS.NEXT, TAGS.TAILWIND],
-  // },
-  // {
-  //   title: "AdventJS - Retos de programación con JavaScript y TypeScript",
-  //   description:
-  //     "Plataforma gratuita con retos de programación. Más de 1 millón de visitas en un mes. +50K retos completados. Creada desde cero con Next.js, React y Tailwind CSS.",
-  //   link: "https://adventjs.dev",
-  //   image: "/projects/adventjs.webp",
-  //   tags: [TAGS.NEXT, TAGS.TAILWIND],
-  // }, 
   {
     title: "TodoApp",
     description:
-      "Curso de React en Platzi. Proyectos realizados en el curso de React.js. Creado desde cero con React.js, JavaScript y Tailwind CSS.",
-    link: "https://andresdiagom.github.io/curso-react-platzi/",
-    github: "https://github.com/AndresDiagoM/curso-react-platzi",
-    image: "/projects/image.png",
-    tags: [TAGS.REACT],
+      "Este proyecto es una aplicación simple de tareas (Todo) construida con React. Permite a los usuarios crear, eliminar y gestionar sus tareas. La aplicación utiliza hooks de React para la gestión del estado y usa localStorage para persistir las tareas a través de las sesiones del navegador. Usando React 18.",
+    link: "https://andresdiagom.github.io/todo-react-app/",
+    github: "https://github.com/AndresDiagoM/todo-react-app",
+    image: "/projects/todo-app.png",
+    tags: [TAGS.REACT, TAGS.TAILWIND],
   },
   {
     title: "Tienda Virtual",
     description:
-      "Curso de Angular en Platzi. Proyectos realizados en el curso de Angular. Creado desde cero con Angular, TypeScript y Tailwind CSS.",
+      "Aplicación de una tienda virtual creada con Angular. Permite a los usuarios ver productos, añadirlos al carrito y realizar compras. La aplicación utiliza servicios de Angular para la gestión de los datos y rutas para la navegación entre las diferentes vistas.",
     link: "andresdiagom.github.io/my-store/",
     github: "https://github.com/AndresDiagoM/curso-react-platzi",
-    image: "/projects/my-store.png",
-    tags: [TAGS.REACT],
+    image: "/projects/my-store.webp",
+    tags: [TAGS.ANGULAR, TAGS.TAILWIND],
   },
   {
     title: "Tienda Virtual - Backend NodeJs",
     description:
-      "Curso de Node.js en Platzi. Proyectos realizados en el curso de Node.js. Creado desde cero con Node.js, JavaScript y Express.",
+      "REST API para la tienda virtual creada con Node.js 20 y Express 4.18. Permite a la aplicación de la tienda virtual realizar operaciones CRUD en la base de datos. La API utiliza Express para la creación de rutas y PostgreSQL como base de datos.",
     link: "https://curso-nodejs-microservicios.vercel.app",
     github: "https://github.com/AndresDiagoM/curso-nodejs-microservicios",
-    image: "/projects/nodejs-back.jpg",
-    tags: [TAGS.NODEJS, TAGS.EXPRESS],
+    image: "/projects/nodejs-back.webp",
+    tags: [TAGS.NODEJS, TAGS.EXPRESS, TAGS.VERCEL],
   }
 ]
 ---

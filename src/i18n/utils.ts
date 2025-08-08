@@ -19,9 +19,9 @@ export const ui = {
       "Desarrollador web especializado en tecnologías modernas y ciberseguridad.",
     "hero.badge": "Disponible para trabajar",
     "hero.greeting": "Hey, soy Andres Diago",
-    "hero.experience": "+2 años de experiencia.",
+    "hero.experience": "+3 años de experiencia.",
     "hero.location":
-      "de Popayán, Colombia 🇨🇴. Especializado en el desarrollo backend.",
+      "de Popayán, Colombia 🇨🇴. Desarrollador web full stack.",
     "hero.contact": "Contáctame",
     "hero.linkedin": "LinkedIn",
     "about.title": "Sobre mí",
@@ -78,9 +78,8 @@ export const ui = {
       "Web developer specialized in modern technologies and cybersecurity.",
     "hero.badge": "Available for work",
     "hero.greeting": "Hey, I'm Andres Diago",
-    "hero.experience": "+2 years of experience.",
-    "hero.location":
-      "from Popayán, Colombia 🇨🇴. Specialized in backend development.",
+    "hero.experience": "+3 years of experience.",
+    "hero.location": "from Popayán, Colombia 🇨🇴. Full stack web developer.",
     "hero.contact": "Contact me",
     "hero.linkedin": "LinkedIn",
     "about.title": "About me",

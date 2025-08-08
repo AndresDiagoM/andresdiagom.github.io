@@ -1,9 +1,17 @@
 ---
-const personalImageAlt = "Andres Diago"
 import Badge from "@/components/Badge.astro"
 import LinkedInIcon from "@/components/icons/LinkedIn.astro"
 import MailIcon from "@/components/icons/Mail.astro"
 import SocialPill from "@/components/SocialPill.astro"
+import { useTranslations } from "../i18n/utils"
+const personalImageAlt = "Andres Diago"
+
+interface Props {
+  lang?: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
 ---
 
 <div class="max-w-xl">
@@ -19,29 +27,29 @@ import SocialPill from "@/components/SocialPill.astro"
       rel="noopener"
       class="flex items-center transition md:justify-center md:hover:scale-105"
     >
-      <Badge>Disponible para trabajar</Badge>
+      <Badge>{t("hero.badge")}</Badge>
     </a>
   </div>
   <h1
     class="text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl dark:text-white"
   >
-    Hey, soy Andres Diago
+    {t("hero.greeting")}
   </h1>
   <p
     class="mt-6 text-xl text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-yellow-500 [&>strong]:font-semibold dark:text-gray-300"
   >
-    +2 años de experiencia. <strong
-      >Ingeniero en Electrónica y Telecomunicaciones</strong
-    > de Popayán, Colombia 🇨🇴. Especializado en el desarrollo backend.
+    {t("hero.experience")} <strong
+      >{t("hero.subtitle")}</strong
+    > {t("hero.location")}
   </p>
   <nav class="flex flex-wrap gap-4 mt-8">
     <SocialPill href="mailto:andresdiag@unicauca.edu.co">
       <MailIcon class="size-4" />
-      Contáctame
+      {t("hero.contact")}
     </SocialPill>
     <SocialPill href="https://linkedin.com/in/andres-felipe-diago-matta/">
       <LinkedInIcon class="size-4" />
-      LinkedIn
+      {t("hero.linkedin")}
     </SocialPill>
   </nav>
 </div>

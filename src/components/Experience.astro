@@ -1,26 +1,32 @@
 ---
+import { useTranslations } from "../i18n/utils"
 import ExperienceItem from "./ExperienceItem.astro"
+
+interface Props {
+  lang: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
+
 const EXPERIENCE = [
   {
-    date: "Actualmente...",
-    title: "Desarrollador Backend",
-    company: "TBBC",
-    description:
-      "Desarrollo de aplicaciones web. Implementación de servicios RESTful. Creación de microservicios con Node.js y Express. Autenticación y autorización con JWT. Implementación de pruebas unitarias y de integración. Integración de servicios cloud con AWS, para aplicaciones serverless.",
+    date: t("experience.current.date"),
+    title: t("experience.current.title"),
+    company: t("experience.current.company"),
+    description: t("experience.current.description"),
   },
   {
-    date: "Septiembre 2023",
-    title: "Practica Profesional - Ciberseguridad",
-    company: "TBBC",
-    description:
-      "Apoyo en la implementación de la norma ISO 27001. Creación de políticas de seguridad. Adopción de OWASP Top 10, como guía de buenas prácticas de seguridad. Analisis de vulnerabilidades en aplicaciones web, con SAST, DAST y SCA. Mitiagación de vulnerabilidades.",
+    date: t("experience.intern.date"),
+    title: t("experience.intern.title"),
+    company: t("experience.intern.company"),
+    description: t("experience.intern.description"),
   },
   {
-    date: "Agosto 2022",
-    title: "Practica Laboral - Desarrollo Web",
-    company: "Universidad del Cauca",
-    description:
-      "Modelado de una problemática de la vida real, para la creación de una aplicación web. Desarrollo de una aplicación web con PHP, HTML, CSS y JavaScript. Implementación de una base de datos relacional con MySQL. Despliegue de la aplicación en un servidor on-premise de la universidad.",
+    date: t("experience.university.date"),
+    title: t("experience.university.title"),
+    company: t("experience.university.company"),
+    description: t("experience.university.description"),
   },
 ]
 ---

@@ -1,4 +1,5 @@
 ---
+import { useTranslations } from "../i18n/utils"
 import Angular from "./icons/Angular.astro"
 import Express from "./icons/ExpressJS.astro"
 import GitHub from "./icons/GitHub.astro"
@@ -9,6 +10,13 @@ import React from "./icons/React.astro"
 import Tailwind from "./icons/Tailwind.astro"
 import Vercel from "./icons/Vercel.astro"
 import LinkButton from "./LinkButton.astro"
+
+interface Props {
+  lang: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
 
 const TAGS = {
   NEXT: {
@@ -49,27 +57,32 @@ const TAGS = {
 }
 const PROJECTS = [
   {
-    title: "TodoApp",
-    description:
-      "Este proyecto es una aplicación simple de tareas (Todo) construida con React. Permite a los usuarios crear, eliminar y gestionar sus tareas. La aplicación utiliza hooks de React para la gestión del estado y usa localStorage para persistir las tareas a través de las sesiones del navegador. Usando React 18.",
+    title: t("projects.movies.title"),
+    description: t("projects.movies.description"),
+    link: "https://movie-nextjs-app-three.vercel.app/home",
+    github: "https://github.com/AndresDiagoM/movie-nextjs-app",
+    image: "/projects/movie-app.webp",
+    tags: [TAGS.NEXT, TAGS.TAILWIND],
+  },
+  {
+    title: t("projects.todo.title"),
+    description: t("projects.todo.description"),
     link: "https://andresdiagom.github.io/todo-react-app/",
     github: "https://github.com/AndresDiagoM/todo-react-app",
     image: "/projects/todo-app.png",
     tags: [TAGS.REACT, TAGS.TAILWIND],
   },
   {
-    title: "Tienda Virtual",
-    description:
-      "Aplicación de una tienda virtual creada con Angular. Permite a los usuarios ver productos, añadirlos al carrito y realizar compras. La aplicación utiliza servicios de Angular para la gestión de los datos y rutas para la navegación entre las diferentes vistas.",
+    title: t("projects.store.title"),
+    description: t("projects.store.description"),
     link: "andresdiagom.github.io/my-store/",
     github: "https://github.com/AndresDiagoM/curso-react-platzi",
     image: "/projects/my-store.webp",
     tags: [TAGS.ANGULAR, TAGS.TAILWIND],
   },
   {
-    title: "Tienda Virtual - Backend NodeJs",
-    description:
-      "REST API para la tienda virtual creada con Node.js 20 y Express 4.18. Permite a la aplicación de la tienda virtual realizar operaciones CRUD en la base de datos. La API utiliza Express para la creación de rutas y PostgreSQL como base de datos.",
+    title: t("projects.backend.title"),
+    description: t("projects.backend.description"),
     link: "https://curso-nodejs-microservicios.vercel.app",
     github: "https://github.com/AndresDiagoM/curso-nodejs-microservicios",
     image: "/projects/nodejs-back.webp",
@@ -111,14 +124,14 @@ const PROJECTS = [
           {github && (
             <LinkButton href={github}>
               <GitHub class="size-6" />
-              Code
+              {t("projects.code")}
               
             </LinkButton>
           )}
           {link && (
             <LinkButton href={link}>
               <Link class="size-4" />
-              Preview
+              {t("projects.preview")}
             </LinkButton>
           )}
         </footer>

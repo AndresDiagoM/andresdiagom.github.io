@@ -1,0 +1,36 @@
+---
+import { languages } from '../i18n/utils';
+
+export interface Props {
+  currentLang: string;
+  currentPath: string;
+}
+
+const { currentLang, currentPath } = Astro.props;
+
+// Remove language prefix from current path
+const pathWithoutLang = currentPath.replace(/^\/(es|en)/, '') || '/';
+
+function getLocalizedPath(lang: string, path: string) {
+  if (lang === 'es') {
+    return path === '/' ? '/' : path;
+  }
+  return `/en${path}`;
+}
+---
+
+<div class="flex items-center gap-2">
+  {Object.entries(languages).map(([lang, label]) => (
+    <a 
+      href={getLocalizedPath(lang, pathWithoutLang)}
+      class={`px-3 py-1 rounded-md text-sm font-medium transition-colors ${
+        currentLang === lang 
+          ? 'bg-blue-500 text-white' 
+          : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-200'
+      }`}
+      aria-label={`Switch to ${label}`}
+    >
+      {label}
+    </a>
+  ))}
+</div>

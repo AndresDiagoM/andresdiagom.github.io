@@ -20,8 +20,7 @@ export const ui = {
     "hero.badge": "Disponible para trabajar",
     "hero.greeting": "Hey, soy Andres Diago",
     "hero.experience": "+3 años de experiencia.",
-    "hero.location":
-      "de Popayán, Colombia 🇨🇴. Desarrollador web full stack.",
+    "hero.location": "de Popayán, Colombia 🇨🇴. Desarrollador web full stack.",
     "hero.contact": "Contáctame",
     "hero.linkedin": "LinkedIn",
     "about.title": "Sobre mí",
@@ -49,6 +48,9 @@ export const ui = {
     "projects.backend.title": "Tienda Virtual - Backend NodeJs",
     "projects.backend.description":
       "REST API para la tienda virtual creada con Node.js 20 y Express 4.18. Permite a la aplicación de la tienda virtual realizar operaciones CRUD en la base de datos. La API utiliza Express para la creación de rutas y PostgreSQL como base de datos.",
+    "projects.simplixy.title": "Simplixity Chat",
+    "projects.simplixy.description":
+      "Plataforma SaaS multi-tenant de mensajería WhatsApp con capacidades de chat en tiempo real. Integra la API de WhatsApp Business de Meta, procesamiento asíncrono con BullMQ y Redis, y respuestas automatizadas mediante bots de OpenAI Assistants. Sistema completo con frontend en React + TypeScript y backend en Node.js + Express con PostgreSQL.",
     "experience.current.date": "Actualmente...",
     "experience.current.title": "Desarrollador Backend",
     "experience.current.company": "TBBC",
@@ -107,6 +109,9 @@ export const ui = {
     "projects.backend.title": "Virtual Store - NodeJs Backend",
     "projects.backend.description":
       "REST API for the virtual store created with Node.js 20 and Express 4.18. Allows the virtual store application to perform CRUD operations on the database. The API uses Express for route creation and PostgreSQL as database.",
+    "projects.simplixy.title": "Simplixity Chat",
+    "projects.simplixy.description":
+      "Multi-tenant SaaS WhatsApp messaging platform with real-time chat capabilities. Integrates Meta's WhatsApp Business API, asynchronous processing with BullMQ and Redis, and automated responses using OpenAI Assistants bots. Complete system with React + TypeScript frontend and Node.js + Express backend with PostgreSQL.",
     "experience.current.date": "Currently...",
     "experience.current.title": "Backend Developer",
     "experience.current.company": "TBBC",

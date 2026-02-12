@@ -51,10 +51,15 @@ export const ui = {
     "projects.simplixy.title": "Simplixity Chat",
     "projects.simplixy.description":
       "Plataforma SaaS multi-tenant de mensajería WhatsApp con capacidades de chat en tiempo real. Integra la API de WhatsApp Business de Meta, procesamiento asíncrono con BullMQ y Redis, y respuestas automatizadas mediante bots de OpenAI Assistants. Sistema completo con frontend en React + TypeScript y backend en Node.js + Express con PostgreSQL.",
-    "experience.current.date": "Actualmente...",
-    "experience.current.title": "Desarrollador Backend",
-    "experience.current.company": "TBBC",
-    "experience.current.description":
+    "experience.fullstack.date": "Enero 2025 - Actualmente",
+    "experience.fullstack.title": "Desarrollador Full Stack",
+    "experience.fullstack.company": "TBBC",
+    "experience.fullstack.description":
+      "Desarrollo y mantenimiento de aplicaciones web full-stack responsivas utilizando React, Next.js y Node.js, con enfoque en la construcción de APIs RESTful usando Express.js y gestión de datos con PostgreSQL. Desarrollo de un chatbot para un banco importante usando IBM Watson Assistant integrado en un flujo de trabajo n8n con Twilio, habilitando interacciones por WhatsApp y reconocimiento de imágenes para soporte automatizado al cliente. Construcción de un pipeline RAG (Retrieval-Augmented Generation) usando Qdrant como base de datos vectorial, modelos de embedding de OpenAI y Cohere Reranker para mejorar la precisión de consultas y respuestas contextuales. Despliegue de aplicaciones en IBM Cloud Code Engine usando construcciones Docker multi-etapa. Contribución en un entorno full-stack integrando con sistemas empresariales y colaborando con diseñadores para traducir requisitos en soluciones escalables. Participación en ceremonias de desarrollo Ágil incluyendo daily stand-ups, planificación de sprints y retrospectivas. Mitigación de vulnerabilidades de seguridad identificadas en reportes PSIRT usando herramientas como npm audit y Snyk, asegurando la confiabilidad de servicios a escala.",
+    "experience.backend.date": "Enero 2024 - Diciembre 2024",
+    "experience.backend.title": "Desarrollador Backend",
+    "experience.backend.company": "TBBC",
+    "experience.backend.description":
       "Desarrollo de aplicaciones web. Implementación de servicios RESTful. Creación de microservicios con Node.js y Express. Autenticación y autorización con JWT. Implementación de pruebas unitarias y de integración. Integración de servicios cloud con AWS, para aplicaciones serverless.",
     "experience.intern.date": "Septiembre 2023",
     "experience.intern.title": "Practica Profesional - Ciberseguridad",
@@ -112,10 +117,15 @@ export const ui = {
     "projects.simplixy.title": "Simplixity Chat",
     "projects.simplixy.description":
       "Multi-tenant SaaS WhatsApp messaging platform with real-time chat capabilities. Integrates Meta's WhatsApp Business API, asynchronous processing with BullMQ and Redis, and automated responses using OpenAI Assistants bots. Complete system with React + TypeScript frontend and Node.js + Express backend with PostgreSQL.",
-    "experience.current.date": "Currently...",
-    "experience.current.title": "Backend Developer",
-    "experience.current.company": "TBBC",
-    "experience.current.description":
+    "experience.fullstack.date": "January 2025 - Present",
+    "experience.fullstack.title": "Full Stack Developer",
+    "experience.fullstack.company": "TBBC",
+    "experience.fullstack.description":
+      "Developed and maintained responsive, full-stack web applications using React, Next.js, and Node.js, with a focus on building RESTful APIs using Express.js and managing data with PostgreSQL. Engineered a chatbot for a major bank using IBM Watson Assistant integrated into an n8n workflow with Twilio, enabling WhatsApp interactions and image recognition for automated client support. Built a Retrieval-Augmented Generation (RAG) pipeline using Qdrant as the vector database, OpenAI embedding models, and Cohere Reranker to improve query precision and contextual responses. Deployed applications to IBM Cloud Code Engine, using Docker multi-stage builds, demonstrating hands-on experience with cloud platforms and containerization. Contributed to a full-stack environment by integrating with enterprise systems and collaborating with designers to translate requirements into scalable solutions. Participated in Agile development ceremonies including daily stand-ups, sprint planning, and retrospectives. Mitigated security vulnerabilities identified in PSIRT reports by using tools like npm audit and Snyk, ensuring the reliability of services at scale.",
+    "experience.backend.date": "January 2024 - December 2024",
+    "experience.backend.title": "Backend Developer",
+    "experience.backend.company": "TBBC",
+    "experience.backend.description":
       "Web application development. RESTful services implementation. Microservices creation with Node.js and Express. Authentication and authorization with JWT. Unit and integration testing implementation. Cloud services integration with AWS, for serverless applications.",
     "experience.intern.date": "September 2023",
     "experience.intern.title": "Professional Internship - Cybersecurity",

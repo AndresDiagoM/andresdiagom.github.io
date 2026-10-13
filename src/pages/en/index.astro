@@ -6,53 +6,57 @@ import Experience from "../../components/Experience.astro"
 import Hero from "../../components/Hero.astro"
 import Briefcase from "../../components/icons/Briefcase.astro"
 import CodeIcon from "../../components/icons/Code.astro"
+import GitHubIcon from "../../components/icons/GitHub.astro"
 import ProfileCheck from "../../components/icons/ProfileCheck.astro"
+import OpenSource from "../../components/OpenSource.astro"
 import Projects from "../../components/Projects.astro"
 import SectionContainer from "../../components/SectionContainer.astro"
 import TitleSection from "../../components/TitleSection.astro"
 
-import { useTranslations } from '../../i18n/utils'
+import { useTranslations } from "../../i18n/utils"
 
-// English language page
-const lang = 'en';
-const t = useTranslations(lang);
+const lang = "en"
+const t = useTranslations(lang)
 ---
 
-<Layout
-  title="Portfolio - Andres Diago"
-  description="Electronic and telecommunications engineer, web developer, passionate about technology and programming."
->
+<Layout title={t("meta.title")} description={t("meta.description")}>
   <main class="px-4">
     <SectionContainer class="py-16 md:py-36">
-      <Hero lang={lang}>
-      </Hero>
+      <Hero lang={lang} />
     </SectionContainer>
 
     <div class="space-y-24">
-      
-    <SectionContainer id="experience">
-      <TitleSection>
-        <Briefcase class="size-8" />
-        {t('experience.title')}
-      </TitleSection>
-      <Experience lang={lang} />
-    </SectionContainer>
+      <SectionContainer id="experience">
+        <TitleSection>
+          <Briefcase class="size-8" />
+          {t("experience.title")}
+        </TitleSection>
+        <Experience lang={lang} />
+      </SectionContainer>
 
-    <SectionContainer id="projects">
-      <TitleSection>
-        <CodeIcon class="size-7" />
-        {t('projects.title')}
-      </TitleSection>
-      <Projects lang={lang} />
-    </SectionContainer>
+      <SectionContainer id="projects">
+        <TitleSection>
+          <CodeIcon class="size-7" />
+          {t("projects.title")}
+        </TitleSection>
+        <Projects lang={lang} />
+      </SectionContainer>
 
-    <SectionContainer id="about">
-      <TitleSection>
-        <ProfileCheck class="size-8" />
-        {t('about.title')}
-      </TitleSection>
-      <AboutMe lang={lang} />
-    </SectionContainer>
-  </div>
+      <SectionContainer id="opensource">
+        <TitleSection>
+          <GitHubIcon class="size-7" />
+          {t("opensource.title")}
+        </TitleSection>
+        <OpenSource lang={lang} />
+      </SectionContainer>
+
+      <SectionContainer id="about">
+        <TitleSection>
+          <ProfileCheck class="size-8" />
+          {t("about.title")}
+        </TitleSection>
+        <AboutMe lang={lang} />
+      </SectionContainer>
+    </div>
   </main>
 </Layout>

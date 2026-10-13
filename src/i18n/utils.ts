@@ -8,135 +8,183 @@ export const defaultLang = "es";
 
 export const ui = {
   es: {
-    "nav.home": "Inicio",
-    "nav.about": "Sobre mí",
-    "nav.projects": "Proyectos",
+    "meta.title": "Andres Diago — Ingeniero full-stack y sistemas de IA",
+    "meta.description":
+      "Ingeniero full-stack en Popayán, Colombia. Backends event-driven con Node.js/NestJS y Go, Next.js, PostgreSQL y AWS; integraciones de IA (RAG, LLMs). Contribuidor open source en graphify y herdr.",
+
     "nav.experience": "Experiencia",
+    "nav.projects": "Proyectos",
+    "nav.opensource": "Open source",
+    "nav.about": "Sobre mí",
     "nav.contact": "Contacto",
-    "hero.title": "Hola, soy Andrés",
-    "hero.subtitle": "Ingeniero en Electrónica y Telecomunicaciones",
-    "hero.description":
-      "Desarrollador web especializado en tecnologías modernas y ciberseguridad.",
-    "hero.badge": "Disponible para trabajar",
+
+    "hero.badge": "Disponible para proyectos",
     "hero.greeting": "Hey, soy Andres Diago",
-    "hero.experience": "+3 años de experiencia.",
-    "hero.location": "de Popayán, Colombia 🇨🇴. Desarrollador web full stack.",
+    "hero.experience": "+3 años construyendo backends y productos.",
+    "hero.subtitle": "Ingeniero full-stack y de sistemas de IA",
+    "hero.location":
+      "desde Popayán, Colombia 🇨🇴. Node.js/NestJS, Go, Next.js, PostgreSQL y AWS.",
     "hero.contact": "Contáctame",
     "hero.linkedin": "LinkedIn",
-    "about.title": "Sobre mí",
-    "about.description":
-      "¡Soy Leo! Entré al mundo de la Electrónica por mi gusto por la robótica y el IoT, pero me pasé a la Programación y Ciberseguridad. Desde entonces disfruto creando y asegurando experiencias web para los usuarios.",
-    "about.paragraph1":
-      "¡Soy Andres Diago! Entré al mundo de la Electrónica por mi gusto por la robótica y el IoT, pero me pasé a la Programación y Ciberseguridad. Desde entonces disfruto creando y asegurando experiencias web para los usuarios.",
-    "about.paragraph2":
-      "Entre mis éxitos destaco que durante la carrera fui monitor de infraestructura de redes. Además, hice una pasantía con la universidad donde aprendí a modelar un problema y entregar una solución tecnológica. Me encanta el testing y el pentesting, creo en su importancia, y me gusta compartir mi conocimiento sobre ello.",
-    "about.paragraph3":
-      "Cuento con experiencia desarrollando aplicaciones web y haciendo pentesting a aplicaciones web. Con esto he aprendido a identificar las vulnerabilidades comunes y a mitigarlas.",
-    "experience.title": "Experiencia laboral",
+    "hero.github": "GitHub",
+
+    "experience.title": "Experiencia",
+    "experience.tbbc_senior.date": "Enero 2025 — Actualidad",
+    "experience.tbbc_senior.title": "Senior Backend Developer",
+    "experience.tbbc_senior.company": "TBBC · Popayán",
+    "experience.tbbc_senior.description":
+      "Microservicios event-driven para sistemas bancarios: integración con core banking (SOAP), pasarela de pagos PSE, notificaciones (Twilio SMS, FCM) y Active Directory/LDAP. Autenticación JWT + OAuth2, AWS Secrets Manager y API Gateway, MongoDB de alto throughput, despliegues blue-green con auto-scaling en AWS ECS, observabilidad con CloudWatch y microservicios Python/FastAPI para funciones de IA.",
+    "experience.simplixity.date": "2025 — Actualidad · Remoto",
+    "experience.simplixity.title": "Backend Engineer",
+    "experience.simplixity.company": "Simplixity",
+    "experience.simplixity.description":
+      "Backend multi-servicio de una plataforma de mensajería WhatsApp multi-tenant. Arquitectura event-driven con BullMQ/Redis, integración con Meta WhatsApp Business Cloud API y OpenAI Assistants API, MongoDB multi-tenant, despliegue en AWS EC2 con Docker y PM2, CI/CD con GitHub Actions.",
+    "experience.tbbc_backend.date": "Noviembre 2023 — Diciembre 2024",
+    "experience.tbbc_backend.title": "Backend Developer · Data Integration",
+    "experience.tbbc_backend.company": "TBBC · Popayán",
+    "experience.tbbc_backend.description":
+      "Pipelines ETL con Node.js/Express y servicios sobre MongoDB/Mongoose con agregaciones complejas. Integración con AWS (S3, SNS, SQS, Lambda) y patrones de resiliencia: backoff exponencial, idempotencia y circuit breakers.",
+    "experience.unicauca.date": "Marzo 2022 — Enero 2023",
+    "experience.unicauca.title": "Backend → Full Stack Developer (prácticas)",
+    "experience.unicauca.company": "Universidad del Cauca",
+    "experience.unicauca.description":
+      "Dos periodos de práctica: primero en backend (03/2022 – 08/2022) y luego full stack (08/2022 – 01/2023). Modelado de un problema real de la universidad y entrega de una aplicación web desplegada en servidores on-premise.",
+
     "projects.title": "Proyectos",
-    "projects.preview": "Vista previa",
+    "projects.preview": "Ver",
     "projects.code": "Código",
+    "projects.nda": "Cliente bajo NDA",
+    "projects.connecthub.title": "connectHUB — The Unconnected Foundation",
+    "projects.connecthub.description":
+      "Portal multi-tenant para gestionar conectividad Starlink en despliegues humanitarios de seis países. Monorepo Turborepo con Next.js (App Router) y NestJS sobre AWS, Row-Level Security por organización y RBAC, integrado con la API de Starlink. Sirve entre 3.000 y 4.600 líneas de servicio.",
+    "projects.bookkeeping.title": "SaaS de contabilidad con IA",
+    "projects.bookkeeping.description":
+      "Producto en beta para dueños de pequeños negocios y firmas contables. Construí la integración del pipeline de extractos bancarios: el PDF sube a S3, se extrae con AWS Bedrock y cada transacción se categoriza contra el plan de cuentas con cuatro motores en paralelo (reglas aprendidas, dos backends RAG sobre pgvector y un clasificador LLM), con vista de revisión por transacción y un trainer interno que devuelve las correcciones al vector store. También el modelo de 6 roles con permisos de dinero auditados, el dashboard multi-cliente para firmas y el registro de +160 escenarios de notificaciones. NestJS 11, TypeORM, PostgreSQL 16, Next.js 16, Plaid, Stripe, Everee.",
+    "projects.crm.title": "CRM de leads con Power Dialer",
+    "projects.crm.description":
+      "Plataforma SaaS de gestión de leads (formularios, llamadas y SMS automatizados, suscripciones) en producción. Integré el módulo Power Dialer al dashboard (campañas, llamadas en vivo, grabaciones, ACL por rol) y desplegué el sistema en AWS EC2 con Docker Compose, Nginx + TLS y GitHub Container Registry. NestJS 10, MySQL con replicación, Bull + Redis, Socket.IO, Twilio (voz, SMS, A2P 10DLC), Stripe, microservicio de scraping con Puppeteer y librería de contratos compartida en AWS CodeArtifact.",
+    "projects.simplixity.title": "Simplixity Chat",
+    "projects.simplixity.description":
+      "Plataforma SaaS multi-tenant de mensajería WhatsApp con chat en tiempo real. Integra la API de WhatsApp Business de Meta, procesamiento asíncrono con BullMQ y Redis, y respuestas automatizadas con bots de OpenAI Assistants. Frontend en React + TypeScript, backend en Node.js + Express con PostgreSQL.",
     "projects.movies.title": "Movies App",
     "projects.movies.description":
-      "Aplicación de películas construida con Next.js 15 y Tailwind CSS. Permite a los usuarios buscar películas, ver detalles y explorar diferentes géneros. Utiliza la API de The Movie Database (TMDB) para obtener información actualizada sobre las películas. Es una PWA (Progressive Web App) que se puede instalar en dispositivos móviles y de escritorio.",
-    "projects.todo.title": "TodoApp",
-    "projects.todo.description":
-      "Este proyecto es una aplicación simple de tareas (Todo) construida con React. Permite a los usuarios crear, eliminar y gestionar sus tareas. La aplicación utiliza hooks de React para la gestión del estado y usa localStorage para persistir las tareas a través de las sesiones del navegador. Usando React 18.",
-    "projects.store.title": "Tienda Virtual",
-    "projects.store.description":
-      "Aplicación de una tienda virtual creada con Angular. Permite a los usuarios ver productos, añadirlos al carrito y realizar compras. La aplicación utiliza servicios de Angular para la gestión de los datos y rutas para la navegación entre las diferentes vistas.",
-    "projects.backend.title": "Tienda Virtual - Backend NodeJs",
-    "projects.backend.description":
-      "REST API para la tienda virtual creada con Node.js 20 y Express 4.18. Permite a la aplicación de la tienda virtual realizar operaciones CRUD en la base de datos. La API utiliza Express para la creación de rutas y PostgreSQL como base de datos.",
-    "projects.simplixy.title": "Simplixity Chat",
-    "projects.simplixy.description":
-      "Plataforma SaaS multi-tenant de mensajería WhatsApp con capacidades de chat en tiempo real. Integra la API de WhatsApp Business de Meta, procesamiento asíncrono con BullMQ y Redis, y respuestas automatizadas mediante bots de OpenAI Assistants. Sistema completo con frontend en React + TypeScript y backend en Node.js + Express con PostgreSQL.",
-    "experience.fullstack.date": "Enero 2025 - Actualmente",
-    "experience.fullstack.title": "Desarrollador Full Stack",
-    "experience.fullstack.company": "TBBC",
-    "experience.fullstack.description":
-      "Desarrollo y mantenimiento de aplicaciones web full-stack responsivas utilizando React, Next.js y Node.js, con enfoque en la construcción de APIs RESTful usando Express.js y gestión de datos con PostgreSQL. Desarrollo de un chatbot para un banco importante usando IBM Watson Assistant integrado en un flujo de trabajo n8n con Twilio, habilitando interacciones por WhatsApp y reconocimiento de imágenes para soporte automatizado al cliente. Construcción de un pipeline RAG (Retrieval-Augmented Generation) usando Qdrant como base de datos vectorial, modelos de embedding de OpenAI y Cohere Reranker para mejorar la precisión de consultas y respuestas contextuales. Despliegue de aplicaciones en IBM Cloud Code Engine usando construcciones Docker multi-etapa. Contribución en un entorno full-stack integrando con sistemas empresariales y colaborando con diseñadores para traducir requisitos en soluciones escalables. Participación en ceremonias de desarrollo Ágil incluyendo daily stand-ups, planificación de sprints y retrospectivas. Mitigación de vulnerabilidades de seguridad identificadas en reportes PSIRT usando herramientas como npm audit y Snyk, asegurando la confiabilidad de servicios a escala.",
-    "experience.backend.date": "Enero 2024 - Diciembre 2024",
-    "experience.backend.title": "Desarrollador Backend",
-    "experience.backend.company": "TBBC",
-    "experience.backend.description":
-      "Desarrollo de aplicaciones web. Implementación de servicios RESTful. Creación de microservicios con Node.js y Express. Autenticación y autorización con JWT. Implementación de pruebas unitarias y de integración. Integración de servicios cloud con AWS, para aplicaciones serverless.",
-    "experience.intern.date": "Septiembre 2023",
-    "experience.intern.title": "Practica Profesional - Ciberseguridad",
-    "experience.intern.company": "TBBC",
-    "experience.intern.description":
-      "Apoyo en la implementación de la norma ISO 27001. Creación de políticas de seguridad. Adopción de OWASP Top 10, como guía de buenas prácticas de seguridad. Analisis de vulnerabilidades en aplicaciones web, con SAST, DAST y SCA. Mitiagación de vulnerabilidades.",
-    "experience.university.date": "Agosto 2022",
-    "experience.university.title": "Practica Laboral - Desarrollo Web",
-    "experience.university.company": "Universidad del Cauca",
-    "experience.university.description":
-      "Modelado de una problemática de la vida real, para la creación de una aplicación web. Desarrollo de una aplicación web con PHP, HTML, CSS y JavaScript. Implementación de una base de datos relacional con MySQL. Despliegue de la aplicación en un servidor on-premise de la universidad.",
+      "PWA de películas con Next.js 15 y Tailwind sobre la API de TMDB: búsqueda, detalles y exploración por género. Proyecto personal.",
+
+    "opensource.title": "Open source",
+    "opensource.intro":
+      "Contribuciones aceptadas en proyectos de tooling para agentes de código.",
+    "opensource.graphify.description":
+      "Convierte código, documentación y esquemas en un grafo de conocimiento consultable por agentes. Python.",
+    "opensource.graphify.pr4391":
+      "#4391 — el shrink guard descartaba nodos semánticos deduplicados contra su gemelo AST al reconstruir el grafo; se corrigió la exención, se plegaron alias de campos de nodos/aristas del LLM y se añadieron pruebas de regresión end-to-end con control negativo.",
+    "opensource.herdr.description":
+      "Controla agentes de código (Claude Code, Codex, opencode) desde Telegram. Go.",
+    "opensource.herdr.pr13":
+      "#13 — CodexReader: localiza el rollout del hilo de Codex y devuelve la respuesta final del último turno en lugar de la cola del terminal (~2.000 líneas con pruebas).",
+    "opensource.herdr.pr11":
+      "#11 — el daemon abría una ventana de consola por cada proceso hijo en Windows; helper con CREATE_NO_WINDOW y un check de CI que impide nuevos exec.Command directos.",
+    "opensource.herdr.pr9":
+      "#9 — el instalador de PowerShell fallaba al calcular el hash cuando se lanzaba desde pwsh; se calcula vía .NET.",
+    "opensource.view": "Ver PR",
+
+    "about.title": "Sobre mí",
+    "about.paragraph1":
+      "Soy ingeniero en Electrónica y Telecomunicaciones de la Universidad del Cauca, y llevo más de tres años construyendo software: hoy backends event-driven para banca en TBBC, una plataforma de mensajería en Simplixity y productos para clientes en Estados Unidos como freelance.",
+    "about.paragraph2":
+      "Lo que más hago: diseñar servicios que integran sistemas de terceros (pagos, telefonía, bancos, APIs de IA) sin que se rompan bajo carga, y llevar funciones de IA a producción con RAG, evaluación por motores y revisión humana. Trabajo con TypeScript, Go y Python; PostgreSQL, MongoDB y Redis; AWS y Docker.",
+    "about.paragraph3":
+      "Contribuyo a herramientas open source para agentes de código (graphify, herdr) y fundé Apolocode SAS, desde donde entrego proyectos con un equipo pequeño y distribuido. Trabajo en español e inglés.",
+
     "footer.rights": "Todos los derechos reservados.",
   },
   en: {
-    "nav.home": "Home",
-    "nav.about": "About",
-    "nav.projects": "Projects",
+    "meta.title": "Andres Diago — Full-stack & AI systems engineer",
+    "meta.description":
+      "Full-stack engineer in Popayán, Colombia. Event-driven backends with Node.js/NestJS and Go, Next.js, PostgreSQL and AWS; AI integrations (RAG, LLMs). Open-source contributor to graphify and herdr.",
+
     "nav.experience": "Experience",
+    "nav.projects": "Projects",
+    "nav.opensource": "Open source",
+    "nav.about": "About",
     "nav.contact": "Contact",
-    "hero.title": "Hi, I'm Andrés",
-    "hero.subtitle": "Electronic and Telecommunications Engineer",
-    "hero.description":
-      "Web developer specialized in modern technologies and cybersecurity.",
-    "hero.badge": "Available for work",
+
+    "hero.badge": "Available for projects",
     "hero.greeting": "Hey, I'm Andres Diago",
-    "hero.experience": "+3 years of experience.",
-    "hero.location": "from Popayán, Colombia 🇨🇴. Full stack web developer.",
+    "hero.experience": "+3 years building backends and products.",
+    "hero.subtitle": "Full-stack & AI systems engineer",
+    "hero.location":
+      "from Popayán, Colombia 🇨🇴. Node.js/NestJS, Go, Next.js, PostgreSQL and AWS.",
     "hero.contact": "Contact me",
     "hero.linkedin": "LinkedIn",
-    "about.title": "About me",
-    "about.description":
-      "I'm Leo! I entered the world of Electronics because of my love for robotics and IoT, but I moved to Programming and Cybersecurity. Since then I enjoy creating and securing web experiences for users.",
-    "about.paragraph1":
-      "I'm Andres Diago! I entered the world of Electronics because of my love for robotics and IoT, but I moved to Programming and Cybersecurity. Since then I enjoy creating and securing web experiences for users.",
-    "about.paragraph2":
-      "Among my achievements, I highlight that during my studies I was a network infrastructure monitor. Additionally, I did an internship with the university where I learned to model a problem and deliver a technological solution. I love testing and pentesting, I believe in their importance, and I like to share my knowledge about it.",
-    "about.paragraph3":
-      "I have experience developing web applications and performing pentesting on web applications. With this I have learned to identify common vulnerabilities and mitigate them.",
-    "experience.title": "Work Experience",
+    "hero.github": "GitHub",
+
+    "experience.title": "Experience",
+    "experience.tbbc_senior.date": "January 2025 — Present",
+    "experience.tbbc_senior.title": "Senior Backend Developer",
+    "experience.tbbc_senior.company": "TBBC · Popayán",
+    "experience.tbbc_senior.description":
+      "Event-driven microservices for banking systems: core banking integration (SOAP), the PSE payment gateway, notifications (Twilio SMS, FCM) and Active Directory/LDAP. JWT + OAuth2 auth, AWS Secrets Manager and API Gateway, high-throughput MongoDB, blue-green auto-scaled deployments on AWS ECS, CloudWatch observability and Python/FastAPI microservices for AI features.",
+    "experience.simplixity.date": "2025 — Present · Remote",
+    "experience.simplixity.title": "Backend Engineer",
+    "experience.simplixity.company": "Simplixity",
+    "experience.simplixity.description":
+      "Multi-service backend for a multi-tenant WhatsApp messaging platform. Event-driven architecture with BullMQ/Redis, Meta WhatsApp Business Cloud API and OpenAI Assistants API integrations, multi-tenant MongoDB, deployment on AWS EC2 with Docker and PM2, CI/CD with GitHub Actions.",
+    "experience.tbbc_backend.date": "November 2023 — December 2024",
+    "experience.tbbc_backend.title": "Backend Developer · Data Integration",
+    "experience.tbbc_backend.company": "TBBC · Popayán",
+    "experience.tbbc_backend.description":
+      "ETL pipelines with Node.js/Express and MongoDB/Mongoose services with complex aggregations. AWS integration (S3, SNS, SQS, Lambda) and resilience patterns: exponential backoff, idempotency and circuit breakers.",
+    "experience.unicauca.date": "March 2022 — January 2023",
+    "experience.unicauca.title": "Backend → Full Stack Developer (internships)",
+    "experience.unicauca.company": "Universidad del Cauca",
+    "experience.unicauca.description":
+      "Two internship periods: backend first (03/2022 – 08/2022), then full stack (08/2022 – 01/2023). Modeled a real problem at the university and delivered a web application deployed on on-premise servers.",
+
     "projects.title": "Projects",
-    "projects.preview": "Preview",
+    "projects.preview": "Visit",
     "projects.code": "Code",
+    "projects.nda": "Client under NDA",
+    "projects.connecthub.title": "connectHUB — The Unconnected Foundation",
+    "projects.connecthub.description":
+      "Multi-tenant portal to manage Starlink connectivity for humanitarian deployments across six countries. Turborepo monorepo with Next.js (App Router) and NestJS on AWS, per-organization Row-Level Security and RBAC, integrated with the Starlink API. Serves 3,000–4,600 service lines.",
+    "projects.bookkeeping.title": "AI-assisted bookkeeping SaaS",
+    "projects.bookkeeping.description":
+      "Beta product for small-business owners and accounting firms. I built the bank-statement pipeline integration: the PDF lands in S3, is extracted with AWS Bedrock, and every transaction is categorized against the chart of accounts by four engines in parallel (learned rules, two RAG backends on pgvector and an LLM classifier), with a per-transaction review view and an internal trainer that feeds corrections back into the vector store. Also the 6-role permission model with audited money permissions, the multi-client dashboard for firms and the registry of 160+ notification scenarios. NestJS 11, TypeORM, PostgreSQL 16, Next.js 16, Plaid, Stripe, Everee.",
+    "projects.crm.title": "Lead-management CRM with Power Dialer",
+    "projects.crm.description":
+      "Production SaaS for lead management (forms, automated calls and SMS, subscriptions). I integrated the Power Dialer module into the dashboard (campaigns, live calls, recordings, role-based ACL) and deployed the system on AWS EC2 with Docker Compose, Nginx + TLS and GitHub Container Registry. NestJS 10, replicated MySQL, Bull + Redis, Socket.IO, Twilio (voice, SMS, A2P 10DLC), Stripe, a Puppeteer scraping microservice and a shared contracts library on AWS CodeArtifact.",
+    "projects.simplixity.title": "Simplixity Chat",
+    "projects.simplixity.description":
+      "Multi-tenant SaaS WhatsApp messaging platform with real-time chat. Integrates Meta's WhatsApp Business API, asynchronous processing with BullMQ and Redis, and automated replies with OpenAI Assistants bots. React + TypeScript frontend, Node.js + Express backend with PostgreSQL.",
     "projects.movies.title": "Movies App",
     "projects.movies.description":
-      "Movie application built with Next.js 15 and Tailwind CSS. Allows users to search for movies, view details and explore different genres. Uses The Movie Database (TMDB) API to get updated information about movies. It's a PWA (Progressive Web App) that can be installed on mobile and desktop devices.",
-    "projects.todo.title": "TodoApp",
-    "projects.todo.description":
-      "This project is a simple Todo application built with React. It allows users to create, delete, and manage their todos. The application leverages React hooks for state management and uses localStorage to persist todos across browser sessions. Using React 18.",
-    "projects.store.title": "Virtual Store",
-    "projects.store.description":
-      "Virtual store application created with Angular. Allows users to view products, add them to cart and make purchases. The application uses Angular services for data management and routes for navigation between different views.",
-    "projects.backend.title": "Virtual Store - NodeJs Backend",
-    "projects.backend.description":
-      "REST API for the virtual store created with Node.js 20 and Express 4.18. Allows the virtual store application to perform CRUD operations on the database. The API uses Express for route creation and PostgreSQL as database.",
-    "projects.simplixy.title": "Simplixity Chat",
-    "projects.simplixy.description":
-      "Multi-tenant SaaS WhatsApp messaging platform with real-time chat capabilities. Integrates Meta's WhatsApp Business API, asynchronous processing with BullMQ and Redis, and automated responses using OpenAI Assistants bots. Complete system with React + TypeScript frontend and Node.js + Express backend with PostgreSQL.",
-    "experience.fullstack.date": "January 2025 - Present",
-    "experience.fullstack.title": "Full Stack Developer",
-    "experience.fullstack.company": "TBBC",
-    "experience.fullstack.description":
-      "Developed and maintained responsive, full-stack web applications using React, Next.js, and Node.js, with a focus on building RESTful APIs using Express.js and managing data with PostgreSQL. Engineered a chatbot for a major bank using IBM Watson Assistant integrated into an n8n workflow with Twilio, enabling WhatsApp interactions and image recognition for automated client support. Built a Retrieval-Augmented Generation (RAG) pipeline using Qdrant as the vector database, OpenAI embedding models, and Cohere Reranker to improve query precision and contextual responses. Deployed applications to IBM Cloud Code Engine, using Docker multi-stage builds, demonstrating hands-on experience with cloud platforms and containerization. Contributed to a full-stack environment by integrating with enterprise systems and collaborating with designers to translate requirements into scalable solutions. Participated in Agile development ceremonies including daily stand-ups, sprint planning, and retrospectives. Mitigated security vulnerabilities identified in PSIRT reports by using tools like npm audit and Snyk, ensuring the reliability of services at scale.",
-    "experience.backend.date": "January 2024 - December 2024",
-    "experience.backend.title": "Backend Developer",
-    "experience.backend.company": "TBBC",
-    "experience.backend.description":
-      "Web application development. RESTful services implementation. Microservices creation with Node.js and Express. Authentication and authorization with JWT. Unit and integration testing implementation. Cloud services integration with AWS, for serverless applications.",
-    "experience.intern.date": "September 2023",
-    "experience.intern.title": "Professional Internship - Cybersecurity",
-    "experience.intern.company": "TBBC",
-    "experience.intern.description":
-      "Support in ISO 27001 standard implementation. Security policy creation. OWASP Top 10 adoption as security best practices guide. Web application vulnerability analysis with SAST, DAST and SCA. Vulnerability mitigation.",
-    "experience.university.date": "August 2022",
-    "experience.university.title": "Work Internship - Web Development",
-    "experience.university.company": "Universidad del Cauca",
-    "experience.university.description":
-      "Real-life problem modeling for web application creation. Web application development with PHP, HTML, CSS and JavaScript. Relational database implementation with MySQL. Application deployment on university's on-premise server.",
+      "Movie PWA built with Next.js 15 and Tailwind on top of the TMDB API: search, details and browsing by genre. Personal project.",
+
+    "opensource.title": "Open source",
+    "opensource.intro":
+      "Merged contributions to tooling for coding agents.",
+    "opensource.graphify.description":
+      "Turns codebases, docs and schemas into a knowledge graph that agents can query. Python.",
+    "opensource.graphify.pr4391":
+      "#4391 — the shrink guard dropped semantic nodes that had been deduplicated into their AST twin on rebuild; tightened the exemption, folded LLM node/edge field aliases and added end-to-end regression tests with a negative control.",
+    "opensource.herdr.description":
+      "Control coding agents (Claude Code, Codex, opencode) from Telegram. Go.",
+    "opensource.herdr.pr13":
+      "#13 — CodexReader: locates the Codex thread's rollout file and returns the last turn's final answer instead of the terminal tail (~2,000 lines incl. tests).",
+    "opensource.herdr.pr11":
+      "#11 — the daemon opened a console window per child process on Windows; CREATE_NO_WINDOW helper plus a CI check that rejects new direct exec.Command calls.",
+    "opensource.herdr.pr9":
+      "#9 — the PowerShell installer failed to hash the release when launched from pwsh; hash via .NET instead.",
+    "opensource.view": "View PR",
+
+    "about.title": "About me",
+    "about.paragraph1":
+      "I'm an Electronics and Telecommunications engineer from Universidad del Cauca, and I've spent the last three-plus years building software: today, event-driven banking backends at TBBC, a messaging platform at Simplixity, and products for US clients as a freelancer.",
+    "about.paragraph2":
+      "Most of my work is designing services that integrate third-party systems (payments, telephony, banks, AI APIs) without breaking under load, and taking AI features to production with RAG, multi-engine scoring and human review. I work in TypeScript, Go and Python; PostgreSQL, MongoDB and Redis; AWS and Docker.",
+    "about.paragraph3":
+      "I contribute to open-source tooling for coding agents (graphify, herdr) and founded Apolocode SAS, through which I deliver projects with a small distributed team. I work in English and Spanish.",
+
     "footer.rights": "All rights reserved.",
   },
 } as const;

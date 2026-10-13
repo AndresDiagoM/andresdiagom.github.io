@@ -9,38 +9,18 @@ interface Props {
 const { lang = "es" } = Astro.props
 const t = useTranslations(lang)
 
-const EXPERIENCE = [
-  {
-    date: t("experience.fullstack.date"),
-    title: t("experience.fullstack.title"),
-    company: t("experience.fullstack.company"),
-    description: t("experience.fullstack.description"),
-  },
-  {
-    date: t("experience.backend.date"),
-    title: t("experience.backend.title"),
-    company: t("experience.backend.company"),
-    description: t("experience.backend.description"),
-  },
-  {
-    date: t("experience.intern.date"),
-    title: t("experience.intern.title"),
-    company: t("experience.intern.company"),
-    description: t("experience.intern.description"),
-  },
-  {
-    date: t("experience.university.date"),
-    title: t("experience.university.title"),
-    company: t("experience.university.company"),
-    description: t("experience.university.description"),
-  },
-]
+const EXPERIENCE = (["tbbc_senior", "simplixity", "tbbc_backend", "unicauca"] as const).map((k) => ({
+  date: t(`experience.${k}.date`),
+  title: t(`experience.${k}.title`),
+  company: t(`experience.${k}.company`),
+  description: t(`experience.${k}.description`),
+}))
 ---
 
 <ol class="relative mt-16">
   {
     EXPERIENCE.map((experience) => (
-      <li class="">
+      <li>
         <ExperienceItem {...experience} />
       </li>
     ))

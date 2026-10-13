@@ -1,14 +1,16 @@
 ---
 import { useTranslations } from "../i18n/utils"
-import Angular from "./icons/Angular.astro"
+import AWS from "./icons/AWS.astro"
 import Express from "./icons/ExpressJS.astro"
 import GitHub from "./icons/GitHub.astro"
 import Link from "./icons/Link.astro"
+import NestJS from "./icons/NestJS.astro"
 import NextJS from "./icons/NextJS.astro"
 import NodeJS from "./icons/NodeJS18.astro"
+import PostgreSQL from "./icons/PostgreSQL.astro"
 import React from "./icons/React.astro"
+import Redis from "./icons/Redis.astro"
 import Tailwind from "./icons/Tailwind.astro"
-import Vercel from "./icons/Vercel.astro"
 import LinkButton from "./LinkButton.astro"
 
 interface Props {
@@ -19,50 +21,55 @@ const { lang = "es" } = Astro.props
 const t = useTranslations(lang)
 
 const TAGS = {
-  NEXT: {
-    name: "Next.js",
-    class: "bg-black text-white",
-    icon: NextJS,
-  },
-  VERCEL: {
-    name: "Vercel",
-    class: "bg-white text-black",
-    icon: Vercel,
-  },
-  TAILWIND: {
-    name: "Tailwind CSS",
-    class: "bg-[#003159] text-white",
-    icon: Tailwind,
-  },
-  NODEJS: {
-    name: "Node.js",
-    class: "bg-white text-black",
-    icon: NodeJS,
-  },
-  EXPRESS: {
-    name: "Express",
-    class: "bg-[#FFFFFF] text-black",
-    icon: Express,
-  },
-  REACT: {
-    name: "React",
-    class: "bg-white text-black",
-    icon: React,
-  },
-  ANGULAR: {
-    name: "Angular",
-    class: "bg-[#bd624e] text-black",
-    icon: Angular,
-  },
+  NEXT: { name: "Next.js", class: "bg-black text-white", icon: NextJS },
+  NEST: { name: "NestJS", class: "bg-[#E0234E] text-white", icon: NestJS },
+  NODEJS: { name: "Node.js", class: "bg-white text-black", icon: NodeJS },
+  EXPRESS: { name: "Express", class: "bg-white text-black", icon: Express },
+  REACT: { name: "React", class: "bg-white text-black", icon: React },
+  TAILWIND: { name: "Tailwind", class: "bg-[#003159] text-white", icon: Tailwind },
+  POSTGRES: { name: "PostgreSQL", class: "bg-[#336791] text-white", icon: PostgreSQL },
+  REDIS: { name: "Redis", class: "bg-[#DC382D] text-white", icon: Redis },
+  AWS: { name: "AWS", class: "bg-[#232F3E] text-white", icon: AWS },
 }
+
+// image: path under /public. Leave undefined until you have a screenshot — the
+// card renders a placeholder instead of a broken <img>.
 const PROJECTS = [
   {
-    title: t("projects.simplixy.title"),
-    description: t("projects.simplixy.description"),
-    link: "https://prod.simplixy.ai/dashboard",
+    title: t("projects.connecthub.title"),
+    description: t("projects.connecthub.description"),
+    link: undefined,
+    github: undefined,
+    image: undefined,
+    nda: false,
+    tags: [TAGS.NEXT, TAGS.NEST, TAGS.POSTGRES, TAGS.AWS],
+  },
+  {
+    title: t("projects.bookkeeping.title"),
+    description: t("projects.bookkeeping.description"),
+    link: undefined,
+    github: undefined,
+    image: undefined,
+    nda: true,
+    tags: [TAGS.NEST, TAGS.NEXT, TAGS.POSTGRES, TAGS.AWS],
+  },
+  {
+    title: t("projects.crm.title"),
+    description: t("projects.crm.description"),
+    link: undefined,
+    github: undefined,
+    image: undefined,
+    nda: true,
+    tags: [TAGS.NEST, TAGS.NEXT, TAGS.REDIS, TAGS.AWS],
+  },
+  {
+    title: t("projects.simplixity.title"),
+    description: t("projects.simplixity.description"),
+    link: undefined,
     github: "https://github.com/AndresDiagoM/simplixity-chat",
     image: "/projects/simplixy.png",
-    tags: [TAGS.REACT, TAGS.NODEJS, TAGS.EXPRESS, TAGS.TAILWIND],
+    nda: false,
+    tags: [TAGS.REACT, TAGS.NODEJS, TAGS.EXPRESS, TAGS.REDIS],
   },
   {
     title: t("projects.movies.title"),
@@ -70,86 +77,76 @@ const PROJECTS = [
     link: "https://movie-nextjs-app-three.vercel.app/home",
     github: "https://github.com/AndresDiagoM/movie-nextjs-app",
     image: "/projects/movie-app.webp",
+    nda: false,
     tags: [TAGS.NEXT, TAGS.TAILWIND],
   },
-  {
-    title: t("projects.todo.title"),
-    description: t("projects.todo.description"),
-    link: "https://andresdiagom.github.io/todo-react-app/",
-    github: "https://github.com/AndresDiagoM/todo-react-app",
-    image: "/projects/todo-app.png",
-    tags: [TAGS.REACT, TAGS.TAILWIND],
-  },
-  {
-    title: t("projects.store.title"),
-    description: t("projects.store.description"),
-    link: "andresdiagom.github.io/my-store/",
-    github: "https://github.com/AndresDiagoM/curso-react-platzi",
-    image: "/projects/my-store.webp",
-    tags: [TAGS.ANGULAR, TAGS.TAILWIND],
-  },
-  {
-    title: t("projects.backend.title"),
-    description: t("projects.backend.description"),
-    link: "https://curso-nodejs-microservicios.vercel.app",
-    github: "https://github.com/AndresDiagoM/curso-nodejs-microservicios",
-    image: "/projects/nodejs-back.webp",
-    tags: [TAGS.NODEJS, TAGS.EXPRESS, TAGS.VERCEL],
-  },
-  
 ]
 ---
 
 <div class="flex flex-col gap-y-16">
   {
-    PROJECTS.map(({ image, title, description, tags, link, github }) => (
-    <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
-  <div class="w-full md:w-1/2">
-    <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
-      <img alt="Porject img" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
-    </div>
-  </div>
+    PROJECTS.map(({ image, title, description, tags, link, github, nda }) => (
+      <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
+        <div class="w-full md:w-1/2">
+          <div class="relative flex flex-col items-center gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
+            {image ? (
+              <img
+                alt={title}
+                class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105"
+                loading="lazy"
+                src={image}
+              />
+            ) : (
+              <div class="flex items-center justify-center w-full h-56 sm:h-full bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-800 dark:to-gray-900">
+                <span class="px-6 text-2xl font-bold text-center text-gray-500 dark:text-gray-500">
+                  {title}
+                </span>
+              </div>
+            )}
+          </div>
+        </div>
 
-  <div class="w-full md:w-1/2 md:max-w-lg">
-    <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100">
-      {title}
-    </h3>
-    <div class="flex flex-wrap mt-2">
-      <ul class="flex flex-row mb-2 gap-x-2">
-          {tags.map((tag) => (
-            <li>
-              <span
-                class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 `}
-              >
-                <tag.icon class="size-4" />
-                {tag.name}
-              </span>
-            </li>
-          ))}
-        </ul>
+        <div class="w-full md:w-1/2 md:max-w-lg">
+          <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100">{title}</h3>
+          <div class="flex flex-wrap mt-2">
+            <ul class="flex flex-row flex-wrap mb-2 gap-2">
+              {tags.map((tag) => (
+                <li>
+                  <span class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2`}>
+                    <tag.icon class="size-4" />
+                    {tag.name}
+                  </span>
+                </li>
+              ))}
+              {nda && (
+                <li>
+                  <span class="flex rounded-full text-xs py-1 px-2 border border-yellow-500/60 text-yellow-600 dark:text-yellow-300">
+                    {t("projects.nda")}
+                  </span>
+                </li>
+              )}
+            </ul>
 
-      <div class="mt-2 text-gray-700 dark:text-gray-400">{description}</div>
-      <footer class="flex items-end justify-start mt-4 gap-x-4">
-          {github && (
-            <LinkButton href={github}>
-              <GitHub class="size-6" />
-              {t("projects.code")}
-              
-            </LinkButton>
-          )}
-          {link && (
-            <LinkButton href={link}>
-              <Link class="size-4" />
-              {t("projects.preview")}
-            </LinkButton>
-          )}
-        </footer>
-    </div>
-  </div>
-</article>
+            <div class="mt-2 text-gray-700 dark:text-gray-400">{description}</div>
+            {(github || link) && (
+              <footer class="flex items-end justify-start mt-4 gap-x-4">
+                {github && (
+                  <LinkButton href={github}>
+                    <GitHub class="size-6" />
+                    {t("projects.code")}
+                  </LinkButton>
+                )}
+                {link && (
+                  <LinkButton href={link}>
+                    <Link class="size-4" />
+                    {t("projects.preview")}
+                  </LinkButton>
+                )}
+              </footer>
+            )}
+          </div>
+        </div>
+      </article>
     ))
   }
 </div>
-
-
-

@@ -1,4 +1,13 @@
 ---
+import { useTranslations } from "../i18n/utils"
+
+interface Props {
+  lang?: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
+const base = lang === "es" ? "/" : `/${lang}/`
 const currentYear = new Date().getFullYear()
 ---
 
@@ -9,20 +18,19 @@ const currentYear = new Date().getFullYear()
     class="rounded-lg w-full max-w-screen-xl mx-auto md:flex md:items-center md:justify-between py-4"
   >
     <span class="text-sm sm:text-center text-zinc-800/90 dark:text-zinc-200/90"
-      >© {currentYear}
-      <a href="https://midu.dev/" class="hover:underline">midudev</a>. Casi
-      todos los derechos reservados
+      >© {currentYear} Andres Diago. {t("footer.rights")}
     </span>
     <ul
       class="flex flex-wrap items-center mt-3 text-sm font-medium dark:text-white/90 sm:mt-0"
     >
       <li>
-        <a href="/#sobre-mi" class="hover:underline me-4 md:me-6">Sobre mí</a>
+        <a href={`${base}#about`} class="hover:underline me-4 md:me-6">{t("nav.about")}</a>
       </li>
       <li>
-        <a id="contacto" href="mailto:miduga@gmail.com" class="hover:underline"
-          >Contacto</a
-        >
+        <a href="https://github.com/AndresDiagoM" target="_blank" rel="noopener" class="hover:underline me-4 md:me-6">GitHub</a>
+      </li>
+      <li>
+        <a id="contact" href="mailto:andresdiag@unicauca.edu.co" class="hover:underline">{t("nav.contact")}</a>
       </li>
     </ul>
   </div>

@@ -1,5 +1,6 @@
 ---
 import Badge from "@/components/Badge.astro"
+import GitHubIcon from "@/components/icons/GitHub.astro"
 import LinkedInIcon from "@/components/icons/LinkedIn.astro"
 import MailIcon from "@/components/icons/Mail.astro"
 import SocialPill from "@/components/SocialPill.astro"
@@ -50,6 +51,10 @@ const t = useTranslations(lang)
     <SocialPill href="https://linkedin.com/in/andres-felipe-diago-matta/">
       <LinkedInIcon class="size-4" />
       {t("hero.linkedin")}
+    </SocialPill>
+    <SocialPill href="https://github.com/AndresDiagoM">
+      <GitHubIcon class="size-4" />
+      {t("hero.github")}
     </SocialPill>
   </nav>
 </div>

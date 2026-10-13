@@ -42,9 +42,9 @@ const lang = pathname.startsWith('/en') ? 'en' : 'es'
       <LanguageSwitcher currentLang={lang} currentPath={pathname} />
     </div>
     
-    <Header />
+    <Header lang={lang} />
     <slot />
-    <Footer />
+    <Footer lang={lang} />
     <style is:global>
       :root {
         color-scheme: light dark;

@@ -1,0 +1,83 @@
+---
+import { useTranslations } from "../i18n/utils"
+import GitHub from "./icons/GitHub.astro"
+import LinkInline from "./LinkInline.astro"
+
+interface Props {
+  lang: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
+
+const REPOS = [
+  {
+    name: "Graphify-Labs/graphify",
+    url: "https://github.com/Graphify-Labs/graphify",
+    language: "Python",
+    description: t("opensource.graphify.description"),
+    prs: [
+      {
+        url: "https://github.com/Graphify-Labs/graphify/pull/4391",
+        text: t("opensource.graphify.pr4391"),
+      },
+    ],
+  },
+  {
+    name: "permgps/herdr-telegram-agents",
+    url: "https://github.com/permgps/herdr-telegram-agents",
+    language: "Go",
+    description: t("opensource.herdr.description"),
+    prs: [
+      {
+        url: "https://github.com/permgps/herdr-telegram-agents/pull/13",
+        text: t("opensource.herdr.pr13"),
+      },
+      {
+        url: "https://github.com/permgps/herdr-telegram-agents/pull/11",
+        text: t("opensource.herdr.pr11"),
+      },
+      {
+        url: "https://github.com/permgps/herdr-telegram-agents/pull/9",
+        text: t("opensource.herdr.pr9"),
+      },
+    ],
+  },
+]
+---
+
+<p class="mb-8 text-gray-700 dark:text-gray-400">{t("opensource.intro")}</p>
+
+<div class="grid gap-6 md:grid-cols-2">
+  {
+    REPOS.map((repo) => (
+      <article class="flex flex-col gap-4 p-6 border rounded-xl border-gray-300 bg-white/60 dark:border-gray-800 dark:bg-gray-900/40">
+        <header class="flex items-start justify-between gap-4">
+          <div>
+            <a
+              href={repo.url}
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-2 text-lg font-bold text-gray-800 hover:text-yellow-500 dark:text-gray-100 dark:hover:text-yellow-300"
+            >
+              <GitHub class="size-5" />
+              {repo.name}
+            </a>
+            <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{repo.description}</p>
+          </div>
+          <span class="shrink-0 rounded-full border border-gray-400/60 px-2 py-0.5 text-xs text-gray-600 dark:border-gray-600 dark:text-gray-300">
+            {repo.language}
+          </span>
+        </header>
+        <ul class="flex flex-col gap-3 text-sm text-gray-700 dark:text-gray-300">
+          {repo.prs.map((pr) => (
+            <li class="pl-3 border-l-2 border-yellow-500/60">
+              {pr.text}{" "}
+              <LinkInline href={pr.url}>{t("opensource.view")} →</LinkInline>
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))
+  }
+</div>

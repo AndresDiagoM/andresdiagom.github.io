@@ -1,29 +1,24 @@
 ---
+import { useTranslations } from "../i18n/utils"
 import ThemeToggle from "./ThemeToggle.astro"
 
+interface Props {
+  lang?: keyof typeof import("../i18n/utils").ui
+}
+
+const { lang = "es" } = Astro.props
+const t = useTranslations(lang)
+const base = lang === "es" ? "/" : `/${lang}/`
+
 const navItems = [
-  {
-    title: "Experiencia",
-    label: "experiencia",
-    url: "/#experiencia",
-  },
-  {
-    title: "Proyectos",
-    label: "proyectos",
-    url: "/#proyectos",
-  },
-  {
-    title: "Sobre mí",
-    label: "sobre-mi",
-    url: "/#sobre-mi",
-  },
-  {
-    title: "Contacto",
-    label: "contacto",
-    url: "mailto:miduga@gmail.com",
-  },
+  { title: t("nav.experience"), label: "experience", url: `${base}#experience` },
+  { title: t("nav.projects"), label: "projects", url: `${base}#projects` },
+  { title: t("nav.opensource"), label: "opensource", url: `${base}#opensource` },
+  { title: t("nav.about"), label: "about", url: `${base}#about` },
+  { title: t("nav.contact"), label: "contact", url: "mailto:andresdiag@unicauca.edu.co" },
 ]
 ---
+
 
 <header
   class="fixed top-0 z-10 flex items-center justify-center w-full mx-auto mt-2"

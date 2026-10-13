@@ -1,37 +1,12 @@
-# 👨🏻‍💻 Porfolio para programadores y desarrolladores
+# andresdiagom.github.io
 
-<div align="center">
-<a href="https://porfolio.dev/">
-<img src="./public/porfolio.webp">
-</a>
-<p></p>
-</div>
+Personal site of Andres Diago — full-stack & AI systems engineer. Live at [andresdiagom.github.io](https://andresdiagom.github.io) (Spanish) and [/en](https://andresdiagom.github.io/en/) (English).
 
-<div align="center">
-
-![Astro Badge](https://img.shields.io/badge/Astro-FF3E00?logo=astro&logoColor=fff&style=flat)
-![Tailwind CSS Badge](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=flat)
-![GitHub stars](https://img.shields.io/github/stars/midudev/porfolio.dev)
-![GitHub PRs](https://img.shields.io/github/issues-pr/midudev/porfolio.dev)
-![GitHub forks](https://img.shields.io/github/forks/midudev/porfolio.dev)
-![GitHub issues](https://img.shields.io/github/issues/midudev/porfolio.dev)
-
-</div>
-
-## 🫂 Contribuidores
-
-<a href="https://github.com/midudev/porfolio.dev/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=midudev/porfolio.dev" />
-</a>
-
-<p></p>
-
-
-## 🚀 Instalación
+Built with [Astro](https://astro.build) 5 and Tailwind CSS, starting from [midudev/porfolio.dev](https://github.com/midudev/porfolio.dev) (MIT). All copy lives in `src/i18n/utils.ts`; projects and open-source entries are data arrays in `src/components/Projects.astro` and `src/components/OpenSource.astro`.
 
 ```bash
-git clone 
-cd porfolio.dev
 pnpm install
-pnpm dev
+pnpm dev        # http://localhost:4321
+pnpm build      # astro check + build → dist/
+pnpm deploy     # gh-pages -d dist
 ```

@@ -12,14 +12,48 @@ const t = useTranslations(lang)
 
 const REPOS = [
   {
+    name: "cheaper-inference/OmniRoute",
+    url: "https://github.com/cheaper-inference/OmniRoute",
+    language: "TypeScript",
+    description: t("opensource.omniroute.description"),
+    items: [
+      {
+        url: "https://github.com/cheaper-inference/OmniRoute/pull/16648",
+        text: t("opensource.omniroute.pr16648"),
+        label: t("opensource.view"),
+      },
+      {
+        url: "https://github.com/cheaper-inference/OmniRoute/pull/18851",
+        text: t("opensource.omniroute.pr18851"),
+        label: t("opensource.view"),
+      },
+      {
+        url: "https://github.com/cheaper-inference/OmniRoute/pull/20692",
+        text: t("opensource.omniroute.pr20692"),
+        label: t("opensource.view"),
+      },
+    ],
+  },
+  {
     name: "Graphify-Labs/graphify",
     url: "https://github.com/Graphify-Labs/graphify",
     language: "Python",
     description: t("opensource.graphify.description"),
-    prs: [
+    items: [
       {
         url: "https://github.com/Graphify-Labs/graphify/pull/4391",
         text: t("opensource.graphify.pr4391"),
+        label: t("opensource.view"),
+      },
+      {
+        url: "https://github.com/Graphify-Labs/graphify/pull/4926",
+        text: t("opensource.graphify.pr4926"),
+        label: t("opensource.view"),
+      },
+      {
+        url: "https://github.com/Graphify-Labs/graphify/pull/6314",
+        text: t("opensource.graphify.pr6314"),
+        label: t("opensource.view"),
       },
     ],
   },
@@ -28,18 +62,44 @@ const REPOS = [
     url: "https://github.com/permgps/herdr-telegram-agents",
     language: "Go",
     description: t("opensource.herdr.description"),
-    prs: [
+    items: [
       {
         url: "https://github.com/permgps/herdr-telegram-agents/pull/13",
         text: t("opensource.herdr.pr13"),
+        label: t("opensource.view"),
       },
       {
         url: "https://github.com/permgps/herdr-telegram-agents/pull/11",
         text: t("opensource.herdr.pr11"),
+        label: t("opensource.view"),
       },
       {
-        url: "https://github.com/permgps/herdr-telegram-agents/pull/9",
-        text: t("opensource.herdr.pr9"),
+        url: "https://github.com/permgps/herdr-telegram-agents/pull/52",
+        text: t("opensource.herdr.pr52"),
+        label: t("opensource.view"),
+      },
+    ],
+  },
+  {
+    name: "AndresDiagoM/agent-testing-skills",
+    url: "https://github.com/AndresDiagoM/agent-testing-skills",
+    language: "Skills",
+    description: t("opensource.skills.description"),
+    items: [
+      {
+        url: "https://github.com/AndresDiagoM/agent-testing-skills/tree/main/plugins/test-gate",
+        text: t("opensource.skills.testgate"),
+        label: t("opensource.viewSkill"),
+      },
+      {
+        url: "https://github.com/AndresDiagoM/agent-testing-skills/tree/main/plugins/pgtap-rls",
+        text: t("opensource.skills.pgtap"),
+        label: t("opensource.viewSkill"),
+      },
+      {
+        url: "https://github.com/AndresDiagoM/agent-testing-skills/tree/main/plugins/vitest-speed",
+        text: t("opensource.skills.vitest"),
+        label: t("opensource.viewSkill"),
       },
     ],
   },
@@ -70,10 +130,10 @@ const REPOS = [
           </span>
         </header>
         <ul class="flex flex-col gap-3 text-sm text-gray-700 dark:text-gray-300">
-          {repo.prs.map((pr) => (
+          {repo.items.map((item) => (
             <li class="pl-3 border-l-2 border-yellow-500/60">
-              {pr.text}{" "}
-              <LinkInline href={pr.url}>{t("opensource.view")} →</LinkInline>
+              {item.text}{" "}
+              <LinkInline href={item.url}>{item.label} →</LinkInline>
             </li>
           ))}
         </ul>

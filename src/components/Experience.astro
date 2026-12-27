@@ -9,7 +9,7 @@ interface Props {
 const { lang = "es" } = Astro.props
 const t = useTranslations(lang)
 
-const EXPERIENCE = (["tbbc_senior", "simplixity", "tbbc_backend", "unicauca"] as const).map((k) => ({
+const EXPERIENCE = (["unconnected", "freelance", "apolocode", "tbbc_senior", "tbbc_backend", "unicauca"] as const).map((k) => ({
   date: t(`experience.${k}.date`),
   title: t(`experience.${k}.title`),
   company: t(`experience.${k}.company`),

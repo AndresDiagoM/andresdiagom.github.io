@@ -36,13 +36,22 @@ const TAGS = {
 // card renders a placeholder instead of a broken <img>.
 const PROJECTS = [
   {
-    title: t("projects.connecthub.title"),
-    description: t("projects.connecthub.description"),
+    title: t("projects.starlink.title"),
+    description: t("projects.starlink.description"),
     link: undefined,
     github: undefined,
     image: undefined,
     nda: false,
     tags: [TAGS.NEXT, TAGS.NEST, TAGS.POSTGRES, TAGS.AWS],
+  },
+  {
+    title: t("projects.planner.title"),
+    description: t("projects.planner.description"),
+    link: undefined,
+    github: undefined,
+    image: undefined,
+    nda: false,
+    tags: [TAGS.NEXT, TAGS.NEST, TAGS.AWS],
   },
   {
     title: t("projects.bookkeeping.title"),
@@ -52,6 +61,15 @@ const PROJECTS = [
     image: undefined,
     nda: true,
     tags: [TAGS.NEST, TAGS.NEXT, TAGS.POSTGRES, TAGS.AWS],
+  },
+  {
+    title: t("projects.kivo.title"),
+    description: t("projects.kivo.description"),
+    link: undefined,
+    github: undefined,
+    image: undefined,
+    nda: false,
+    tags: [TAGS.NEST, TAGS.AWS],
   },
   {
     title: t("projects.crm.title"),
@@ -66,10 +84,10 @@ const PROJECTS = [
     title: t("projects.simplixity.title"),
     description: t("projects.simplixity.description"),
     link: undefined,
-    github: "https://github.com/AndresDiagoM/simplixity-chat",
+    github: undefined,
     image: "/projects/simplixy.png",
     nda: false,
-    tags: [TAGS.REACT, TAGS.NODEJS, TAGS.EXPRESS, TAGS.REDIS],
+    tags: [TAGS.REACT, TAGS.EXPRESS, TAGS.POSTGRES, TAGS.REDIS],
   },
   {
     title: t("projects.movies.title"),
@@ -97,7 +115,7 @@ const PROJECTS = [
                 src={image}
               />
             ) : (
-              <div class="flex items-center justify-center w-full h-56 sm:h-full bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-800 dark:to-gray-900">
+              <div class="flex items-center justify-center w-full h-56 bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-800 dark:to-gray-900">
                 <span class="px-6 text-2xl font-bold text-center text-gray-500 dark:text-gray-500">
                   {title}
                 </span>
